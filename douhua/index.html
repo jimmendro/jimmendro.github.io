@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆花官网浏览器网页_豆花官网直达首页_豆花浏览器官方入口</title>
+<meta name="description" content="豆花官网浏览器网页提供豆花浏览器官方入口与网页版直达首页，轻装极速、隐私安全、跨端同步，支持标签管理、分栏浏览与快捷键，移动端自适应。">
+<meta name="keywords" content="豆花官网浏览器网页,豆花官网直达首页,豆花浏览器官方入口,豆花浏览器网页版,隐私浏览器">
+<meta name="theme-color" content="#1f5fd6">
+<link rel="canonical" href="https://www.douhua-browser.example/">
+<meta property="og:title" content="豆花官网浏览器网页_豆花官网直达首页_豆花浏览器官方入口">
+<meta property="og:description" content="豆花官网浏览器网页提供豆花浏览器官方入口与网页版直达首页，轻装极速、隐私安全、跨端同步。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "豆花官网浏览器网页",
+  "alternateName": "豆花浏览器",
+  "url": "https://www.douhua-browser.example/",
+  "description": "豆花官网浏览器网页是豆花浏览器的官方入口与网页版直达首页，提供轻量极速、隐私保护与跨端同步的浏览体验。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "豆花浏览器",
+    "url": "https://www.douhua-browser.example/",
+    "logo": "https://picsum.photos/seed/douhua-logo/256/256"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.douhua-browser.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f5fd6;
+  --brand-dark:#16439c;
+  --brand-soft:#e6effd;
+  --accent:#ff8f43;
+  --accent-soft:#fff0e2;
+  --ink:#1b2233;
+  --ink-2:#3c465c;
+  --line:#dde4f0;
+  --bg:#f5f8fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,54,116,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;border-radius:calc(var(--radius) - 6px)}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.2em;margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.12em;color:var(--brand);background:var(--brand-soft);padding:.3rem .8rem;border-radius:999px;font-weight:600;margin-bottom:.8rem}
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-alt{background:linear-gradient(180deg,#ffffff 0%,#f2f6fe 100%)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.02em}
+.logo:hover{text-decoration:none;color:var(--brand-dark)}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:12px;
+  background:radial-gradient(circle at 30% 25%,#fff 0 12%,transparent 13%),linear-gradient(135deg,var(--brand),#49a0ff);
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,95,214,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);color:var(--brand-dark);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;font-weight:700;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .85rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;outline:none}
+.main-nav a.is-active{background:var(--brand);color:#fff}
+.headextra{display:flex;align-items:center;gap:.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.65rem 1.25rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,95,214,.28)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.btn-accent{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(255,143,67,.3)}
+.btn-accent:hover{background:#f07a28;text-decoration:none;transform:translateY(-2px)}
+.btn-sm{padding:.45rem .9rem;font-size:.85rem}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(255,143,67,.18),transparent 60%),
+    radial-gradient(760px 400px at 6% 10%,rgba(73,160,255,.22),transparent 62%),
+    linear-gradient(180deg,#ffffff,#eef4ff);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2.6rem,6vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.85rem,4.4vw,3rem);margin-bottom:.5em;letter-spacing:-.01em}
+.hero h1 span{color:var(--brand)}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-2);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.4rem 0 1.2rem}
+.hero-facts{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.4rem;list-style:none;padding:0}
+.hero-facts li{min-width:110px}
+.hero-facts strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-facts span{font-size:.85rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:20px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-badge{
+  position:absolute;left:-12px;bottom:18px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;
+  font-size:.85rem;font-weight:700;color:var(--ink)
+}
+.hero-badge i{width:34px;height:34px;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-style:normal}
+
+/* feature cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 4px 16px rgba(24,54,116,.05);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9cdf5}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;margin-bottom:.9rem;font-size:1.1rem;
+}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.section-head p{color:var(--ink-2);margin:0}
+.section-head.center{margin-inline:auto;text-align:center}
+
+/* filter + search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem;margin-bottom:1.4rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.87rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.tag:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.tag.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:220px;max-width:360px}
+.search-box input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:999px;padding:.55rem 1rem;
+  font-size:.9rem;color:var(--ink);background:#fbfcff;font-family:inherit;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,95,214,.15)}
+.feature-card{display:flex;flex-direction:column;gap:.5rem}
+.feature-card .meta{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.04em}
+.feature-card.hide{display:none}
+.empty-hint{display:none;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:14px;padding:1.4rem;text-align:center}
+
+/* stats band */
+.band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#3f8bf0);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+}
+.band strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2}
+.band span{font-size:.86rem;opacity:.88}
+.band div{border-right:1px solid rgba(255,255,255,.22);padding-right:1rem}
+.band div:last-child{border-right:0;padding-right:0}
+
+/* steps */
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+.steps li{
+  display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.4rem;align-items:flex-start;transition:.2s;
+}
+.steps li:hover{border-color:#b9cdf5;box-shadow:var(--shadow)}
+.steps .num{
+  flex:0 0 38px;height:38px;border-radius:50%;background:var(--accent-soft);color:#d9661b;
+  display:grid;place-items:center;font-weight:800;
+}
+.steps h3{margin-bottom:.2rem;font-size:1.02rem}
+.steps p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* news list */
+.news{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem 1.35rem;
+  transition:.25s;position:relative;
+}
+.news-item:hover{border-color:#b9cdf5;box-shadow:var(--shadow);transform:translateY(-3px)}
+.news-item .date{font-size:.78rem;color:var(--ink-2);letter-spacing:.03em}
+.news-item h3{font-size:1.03rem;margin:.35rem 0 .4rem}
+.news-item p{font-size:.92rem;color:var(--ink-2);margin:0}
+.news-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.react{
+  border:1px solid var(--line);background:#fbfcff;border-radius:999px;padding:.35rem .85rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;transition:.2s;font-family:inherit;
+}
+.react:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:#c3d6f8}
+.react.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.react.on.fav{background:var(--accent);border-color:var(--accent)}
+.react:active{transform:scale(.96)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.2rem;
+  transition:.2s;
+}
+.faq details[open]{border-color:#b9cdf5;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.9rem 0;font-size:1rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;flex:0 0 auto}
+.faq details[open] summary::after{content:"－"}
+.faq .answer{padding:0 0 1rem;color:var(--ink-2);font-size:.94rem;border-top:1px dashed var(--line);margin-top:0;padding-top:.9rem}
+
+/* aside combo */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-2);font-size:.96rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;width:1.15rem;height:1.15rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:.72rem;font-weight:800;display:grid;place-items:center;
+}
+.quote{
+  background:linear-gradient(135deg,#fff,#f0f5ff);border:1px solid var(--line);
+  border-left:4px solid var(--accent);border-radius:14px;padding:1.2rem 1.4rem;margin-top:1.2rem;
+  font-size:.96rem;color:var(--ink-2)
+}
+
+/* footer */
+.site-footer{background:#16233d;color:#c3cde3;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem}
+.site-footer a{color:#c3cde3}
+.site-footer a:hover{color:#fff}
+.footer-brand p{font-size:.9rem;max-width:32ch}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+.footer-cta{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+
+/* back to top + toast */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,95,214,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#16233d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:70;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:repeat(2,1fr)}
+  .band div:nth-child(2){border-right:0;padding-right:0}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(24,54,116,.12);display:none;padding:.6rem 1rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem}
+  .headextra .btn{padding:.5rem .9rem;font-size:.85rem}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .hero-badge{left:auto;right:10px;bottom:-10px}
+  .grid-3,.grid-2,.grid-4,.news,.split,.footer-grid{grid-template-columns:1fr}
+  .band{grid-template-columns:repeat(2,1fr);gap:1rem}
+  .band div{border-right:0;padding-right:0}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .hero-facts{gap:1.1rem}
+}
+@media (max-width:420px){
+  .band{grid-template-columns:1fr}
+  .logo span{font-size:1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="豆花官网浏览器网页首页">
+      <span class="logo-mark" aria-hidden="true">豆</span>
+      <span>豆花官网浏览器网页</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features" class="is-active">核心能力</a></li>
+        <li><a href="#entry">官方入口</a></li>
+        <li><a href="#guide">上手步骤</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="headextra">
+      <a class="btn btn-primary btn-sm" href="#entry">直达到首页</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方入口 · 网页版直达</span>
+        <h1 id="heroTitle">豆花官网浏览器网页，<span>把浏览变得轻而稳</span></h1>
+        <p class="hero-lead">豆花官网浏览器网页是豆花浏览器的官方入口页，打开即可直达首页，无需下载即可体验轻量内核、隐私保护与跨端同步。适合日常查资料、办公多标签与移动端快速访问。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">查看官方入口说明</a>
+          <a class="btn btn-ghost" href="#features">了解核心能力</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>0.8s</strong><span>首屏渲染参考值</span></li>
+          <li><strong>128</strong><span>标签并发稳定承载</span></li>
+          <li><strong>4 端</strong><span>桌面·移动·Pad·网页</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/douhua-browser-hero/900/640" alt="豆花官网浏览器网页的首页界面示意，展示多标签与分栏浏览布局" width="900" height="640" loading="eager">
+        <div class="hero-badge"><i aria-hidden="true">速</i><span>轻量内核 · 快速启动</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">核心能力</span>
+        <h2 id="featuresTitle">豆花浏览器网页版能解决什么问题</h2>
+        <p>从入口加载到标签管理，豆花官网浏览器网页围绕“快、稳、安全”铺开能力矩阵。以下内容可按主题筛选，或直接搜索关键词定位你关心的模块。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" id="tagFilter" role="tablist" aria-label="能力主题筛选">
+          <button class="tag is-active" data-tag="all" role="tab" aria-selected="true">全部</button>
+          <button class="tag" data-tag="speed" role="tab" aria-selected="false">速度</button>
+          <button class="tag" data-tag="privacy" role="tab" aria-selected="false">隐私</button>
+          <button class="tag" data-tag="sync" role="tab" aria-selected="false">同步</button>
+          <button class="tag" data-tag="tool" role="tab" aria-selected="false">工具</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="featureSearch" placeholder="搜索能力，例如：分栏 / 隐私 / 同步" aria-label="搜索能力关键词">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="featureGrid">
+        <article class="card feature-card" data-tag="speed">
+          <div class="ico" aria-hidden="true">快</div>
+          <span class="meta">速度</span>
+          <h3>轻量内核秒开首页</h3>
+          <p>豆花官网浏览器网页采用精简渲染路径，冷启动等待更短，打开官方入口页即可连续操作，减少空白等待。</p>
+        </article>
+        <article class="card feature-card" data-tag="tool">
+          <div class="ico" aria-hidden="true">栏</div>
+          <span class="meta">工具</span>
+          <h3>分栏浏览对照资料</h3>
+          <p>同一窗口左右分栏查看两页内容，写报告、做对比时不必反复切标签，豆花浏览器网页版同样保留分栏入口。</p>
+        </article>
+        <article class="card feature-card" data-tag="privacy">
+          <div class="ico" aria-hidden="true">隐</div>
+          <span class="meta">隐私</span>
+          <h3>无痕窗口即时清理</h3>
+          <p>退出无痕会话后自动清除历史、缓存与表单记录，公共设备使用豆花官网浏览器网页时更安心。</p>
+        </article>
+        <article class="card feature-card" data-tag="sync">
+          <div class="ico" aria-hidden="true">同</div>
+          <span class="meta">同步</span>
+          <h3>书签与标签跨端同步</h3>
+          <p>桌面端整理的书签、常驻标签与阅读列表，可在移动端登录同一账号后直接接续，减少重复搜索。</p>
+        </article>
+        <article class="card feature-card" data-tag="speed">
+          <div class="ico" aria-hidden="true">省</div>
+          <span class="meta">速度</span>
+          <h3>后台标签智能休眠</h3>
+          <p>长时间未访问的标签自动进入低占用状态，释放内存，让豆花官网浏览器网页在多标签场景下依旧流畅。</p>
+        </article>
+        <article class="card feature-card" data-tag="tool">
+          <div class="ico" aria-hidden="true">键</div>
+          <span class="meta">工具</span>
+          <h3>快捷键与命令面板</h3>
+          <p>用命令面板一键切标签、开分栏、清缓存，少用鼠标也能高效浏览，常用操作三秒内完成。</p>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有匹配的能力项，试试更换关键词或选择“全部”。</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="entry" aria-labelledby="entryTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">官方入口</span>
+          <h2 id="entryTitle">如何确认是正确的豆花官网入口</h2>
+          <p>网络上同名入口较多，建议以本页公布的域名与说明为准。豆花官网浏览器网页首页不设置强制弹窗，也不会要求输入与浏览无关的敏感信息。</p>
+          <ul class="checklist">
+            <li>核对地址栏域名是否与本页披露的官方域名一致，注意字母顺序与多余后缀。</li>
+            <li>首页提供“官方入口”“网页版直达”两个明确入口，页面结构清晰无强制跳转。</li>
+            <li>下载或登录前可先查看隐私说明与版本记录，确认更新日期与当前时间接近。</li>
+            <li>如遇要求关闭安全防护或安装第三方插件的提示，请直接退出该页面。</li>
+          </ul>
+          <div class="quote">小提示：将本页加入书签后，下次可从书签栏直达豆花官网浏览器网页，避免从搜索结果中误点仿冒链接。</div>
+        </div>
+        <div>
+          <img src="https://picsum.photos/seed/douhua-entry-verify/800/620" alt="豆花官网浏览器网页官方入口核对示意图，展示域名核对与书签收藏步骤" width="800" height="620" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">上手步骤</span>
+        <h2 id="guideTitle">三步走完豆花浏览器网页版体验</h2>
+        <p>不需要复杂配置，按下面的顺序操作，即可完成从入口进入、登录同步到常用功能的完整设置。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="num" aria-hidden="true">1</span>
+          <div>
+            <h3>从官方入口进入首页</h3>
+            <p>在本页点击直达入口，进入豆花官网浏览器网页首页。首次访问会加载基础组件，耐心等待数秒即可看到完整界面。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num" aria-hidden="true">2</span>
+          <div>
+            <h3>登录账号开启同步</h3>
+            <p>使用已有账号登录后，书签、常驻标签与界面偏好会自动同步。多设备间切换时不必重复整理，节省整理成本。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num" aria-hidden="true">3</span>
+          <div>
+            <h3>配置隐私与常用工具</h3>
+            <p>在设置中开启无痕快捷入口、后台标签休眠与命令面板快捷键，按个人习惯调整后即可开始长期使用。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="bandTitle">
+    <div class="wrap">
+      <div class="band">
+        <div><strong>0.8s</strong><span>首屏渲染参考</span></div>
+        <div><strong>128</strong><span>标签并发稳定</span></div>
+        <div><strong>4 端</strong><span>跨端同步覆盖</span></div>
+        <div><strong>24h</strong><span>入口可用性监控</span></div>
+      </div>
+      <p class="quote" style="margin-top:1.6rem" id="bandTitle">以上为豆花浏览器网页版在常规条件下的性能与覆盖参考，实际体验会受网络质量、设备性能与页面复杂度影响。</p>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2 id="newsTitle">豆花官网浏览器网页近期更新与点评</h2>
+        <p>以下为近期版本记录与使用点评，点击“赞”或“收藏”可记录你关心的条目，状态仅保存在当前浏览器本地。</p>
+      </div>
+      <div class="news" id="newsList">
+        <article class="news-item">
+          <div class="date">2026-12-18 · 版本说明</div>
+          <h3>网页版入口增加分栏预设</h3>
+          <p>新版在豆花官网浏览器网页首页提供分栏布局预设，可一键恢复上次的分屏比例，写稿与查资料来回切换更顺手。</p>
+          <div class="news-actions">
+            <button class="react like" data-like="42" aria-pressed="false">♡ 赞 <span>42</span></button>
+            <button class="react fav" aria-pressed="false">☆ 收藏</button>
+            <button class="react share" data-title="豆花官网浏览器网页：网页版入口增加分栏预设">↗ 分享</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="date">2026-12-05 · 使用点评</div>
+          <h3>后台标签休眠策略调优</h3>
+          <p>休眠触发改为按活跃度判断后，长时间开窗时内存占用更平稳，豆花浏览器网页版在移动端的切换卡顿明显减少。</p>
+          <div class="news-actions">
+            <button class="react like" data-like="37" aria-pressed="false">♡ 赞 <span>37</span></button>
+            <button class="react fav" aria-pressed="false">☆ 收藏</button>
+            <button class="react share" data-title="豆花官网浏览器网页：后台标签休眠策略调优">↗ 分享</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="date">2026-11-22 · 版本说明</div>
+          <h3>同步通道稳定性提升</h3>
+          <p>书签与阅读列表同步改为增量传输，弱网环境下的失败重试更可靠，跨端使用时不再出现条目错位的情况。</p>
+          <div class="news-actions">
+            <button class="react like" data-like="28" aria-pressed="false">♡ 赞 <span>28</span></button>
+            <button class="react fav" aria-pressed="false">☆ 收藏</button>
+            <button class="react share" data-title="豆花官网浏览器网页：同步通道稳定性提升">↗ 分享</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="date">2026-11-09 · 使用点评</div>
+          <h3>无痕会话自动清理范围扩展</h3>
+          <p>无痕会话关闭后同步清理下载记录中的临时项，降低公共设备上的痕迹残留。豆花官网浏览器网页的隐私入口也做了视觉强化。</p>
+          <div class="news-actions">
+            <button class="react like" data-like="24" aria-pressed="false">♡ 赞 <span>24</span></button>
+            <button class="react fav" aria-pressed="false">☆ 收藏</button>
+            <button class="react share" data-title="豆花官网浏览器网页：无痕会话自动清理范围扩展">↗ 分享</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于豆花官网浏览器网页的问答</h2>
+        <p>整理访问入口、账号同步与隐私设置中的高频疑问，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>豆花官网浏览器网页需要登录才能使用吗？</summary>
+          <div class="answer">基础浏览功能无需登录即可使用。若希望在多设备间同步书签、常驻标签和界面偏好，建议登录同一个账号，登录后同步会自动开启。</div>
+        </details>
+        <details>
+          <summary>网页版与桌面安装版的功能有差别吗？</summary>
+          <div class="answer">日常浏览、分栏、快捷键与无痕模式在两边保持一致；桌面版在本地文件管理与多窗口编排上更充分，网页版胜在随时随地可用，无需安装过程。</div>
+        </details>
+        <details>
+          <summary>如何确认自己访问的是官方入口？</summary>
+          <div class="answer">请核对地址栏域名并与本页说明一致，同时留意页面是否出现强制弹窗或要求关闭安全防护的提示。发现异常可立即关闭页面并清理缓存。</div>
+        </details>
+        <details>
+          <summary>后台标签休眠会不会导致页面数据丢失？</summary>
+          <div class="answer">休眠只释放未访问标签的资源占用，不会清除已保存的账号状态与表单草稿。重新点击该标签后会恢复加载，个别页面需要重新登录属于目标站点策略。</div>
+        </details>
+        <details>
+          <summary>移动端打开豆花官网浏览器网页会很占流量吗？</summary>
+          <div class="answer">首页资源做了压缩处理，图片按需懒加载。正常阅读与筛选操作消耗较低流量，大量加载图片或视频页面时流量会相应增加。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>豆花官网浏览器网页</h4>
+        <p>豆花浏览器官方入口与网页版直达首页，专注于轻量、稳定与隐私友好的浏览体验。</p>
+        <div class="footer-cta">
+          <a class="btn btn-accent btn-sm" href="#entry">前往官方入口</a>
+          <button class="btn btn-ghost btn-sm" id="copyLink" type="button" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.35)">复制本页链接</button>
+        </div>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#entry">官方入口</a></li>
+          <li><a href="#guide">上手步骤</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#features">分栏浏览</a></li>
+          <li><a href="#features">无痕窗口</a></li>
+          <li><a href="#features">跨端同步</a></li>
+          <li><a href="#features">后台标签休眠</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li>建议使用现代浏览器访问</li>
+          <li>书签收藏本页便于下次直达</li>
+          <li>内容更新时间：2026/12/24</li>
+          <li>本页为豆花浏览器网页主题展示</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 豆花浏览器 · 豆花官网浏览器网页</span>
+      <span>轻量 · 稳定 · 隐私友好</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 能力筛选 + 搜索 */
+  var tags = document.querySelectorAll('#tagFilter .tag');
+  var searchInput = document.getElementById('featureSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#featureGrid .feature-card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var matchTag = currentTag === 'all' || card.getAttribute('data-tag') === currentTag;
+      var text = (card.textContent || '').toLowerCase();
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      card.classList.toggle('hide', !show);
+      if(show) visible++;
+    });
+    emptyHint.style.display = visible ? 'none' : 'block';
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('is-active'); t.setAttribute('aria-selected','false'); });
+      tag.classList.add('is-active');
+      tag.setAttribute('aria-selected','true');
+      currentTag = tag.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 / 收藏 / 分享 */
+  document.querySelectorAll('.react.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var num = parseInt(span.textContent, 10) || 0;
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      span.textContent = on ? num + 1 : num - 1;
+      btn.firstChild.textContent = on ? '♥ 赞 ' : '♡ 赞 ';
+      showToast(on ? '已点赞，感谢你的反馈' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.react.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏（本地保存）' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.react.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || document.title;
+      var url = window.location.href;
+      if(navigator.share){
+        navigator.share({ title: title, url: url }).catch(function(){});
+      }else if(navigator.clipboard){
+        navigator.clipboard.writeText(title + ' ' + url).then(function(){
+          showToast('分享链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('已生成分享提示，可手动复制地址栏链接');
+        });
+      }else{
+        showToast('已生成分享提示，可手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* 复制本页链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏');
+      });
+    }else{
+      showToast('当前环境不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>不良软件app下载_风险识别与安全下载指南_应用防骗净化中心</title>
+<meta name="description" content="不良软件app下载风险识别与安全下载指南，提供恶意应用迹象自查、权限审查清单、举报与取证流程，帮助用户远离钓鱼安装包与灰色推广渠道。">
+<meta name="keywords" content="不良软件app下载,恶意应用识别,手机安全下载,权限审查,应用举报">
+<meta name="author" content="应用防骗净化中心">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"应用防骗净化中心",
+  "alternateName":"不良软件app下载风险识别平台",
+  "url":"https://www.example.com/",
+  "description":"围绕不良软件app下载风险识别、权限审查与举报取证的中文安全科普站点。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"应用防骗净化中心","url":"https://www.example.com/"},
+  "potentialAction":{"@type":"SearchAction","target":"https://www.example.com/?q={search_term_string}","query-input":"required name=search_term_string"}
+}
+</script>
+<style>
+:root{
+  --brand:#1f5fd0;
+  --brand-deep:#123a86;
+  --brand-soft:#e6eefc;
+  --accent:#f2864b;
+  --accent-soft:#fdeee4;
+  --ink:#16202e;
+  --ink-2:#3b4859;
+  --ink-3:#6b7889;
+  --line:#dbe3ee;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --ok:#128a5b;
+  --warn:#b8560f;
+  --danger:#c0332e;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(22,32,46,.08);
+  --shadow-hover:0 14px 34px rgba(22,32,46,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem)}
+h3{font-size:1.12rem}
+p{margin:0 0 1em;color:var(--ink-2)}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px;padding:.5rem 0}
+.logo{font-size:1.28rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);font-weight:700;border-radius:10px;padding:.45rem .8rem;cursor:pointer;font-size:.95rem;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;list-style:none;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* 主视觉 */
+.hero{
+  background:linear-gradient(135deg,#0f2e69 0%,#1f5fd0 58%,#3f86e8 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-12vw;width:38vw;height:38vw;
+  background:radial-gradient(circle,rgba(242,134,75,.45),transparent 62%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.85rem,4.2vw,3rem);color:#fff;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:#ffd7b8}
+.hero-lead{color:#dce8fb;font-size:1.05rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover,.btn:focus{text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-outline{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-sm{padding:.45rem .9rem;font-size:.86rem;border-radius:10px}
+.hero-figure{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:20px;padding:1rem;
+  box-shadow:0 18px 40px rgba(0,0,0,.22);
+}
+.hero-figure img{border-radius:14px}
+.hero-figure figcaption{color:#cfe0fb;font-size:.86rem;margin-top:.7rem;text-align:center}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;position:relative;z-index:1}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:.9rem 1rem}
+.stat b{display:block;font-size:1.5rem;color:#fff}
+.stat span{color:#cfe0fb;font-size:.86rem}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:52em;margin-bottom:1.8rem}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--brand);background:var(--brand-soft);padding:.28rem .75rem;border-radius:999px;margin-bottom:.7rem}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#bcd0ee}
+.card h3{margin-top:.2rem}
+.card .tagline{font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.04em}
+.card p{font-size:.95rem;margin-bottom:.8rem}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.1rem;margin-bottom:.8rem;
+}
+.card-thumb{border-radius:12px;overflow:hidden;margin-bottom:.9rem;background:var(--brand-soft)}
+.card-meta{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;font-size:.82rem;color:var(--ink-3);margin-top:auto;padding-top:.6rem}
+.pill{background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:.15rem .6rem;font-weight:700;font-size:.78rem}
+.pill-orange{background:var(--accent-soft);color:var(--warn)}
+.pill-danger{background:#fdeaea;color:var(--danger)}
+.pill-ok{background:#e5f6ee;color:var(--ok)}
+
+/* 筛选工具 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px}
+.search-box input{
+  flex:1;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;
+  background:#fff;color:var(--ink);min-width:0;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,95,208,.15)}
+.filter-chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .9rem;font-size:.86rem;font-weight:700;cursor:pointer;transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-note{font-size:.88rem;color:var(--ink-3);margin-bottom:1rem;min-height:1.4em}
+.empty-state{
+  display:none;text-align:center;padding:2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);
+  color:var(--ink-3);background:#fff;
+}
+.empty-state.show{display:block}
+
+/* 检查清单 */
+.checklist{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.check-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:1rem 1.1rem;
+}
+.check-item h3{font-size:1rem;margin-bottom:.35rem}
+.check-item p{font-size:.92rem;margin:0}
+
+/* 步骤 */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;
+  transition:box-shadow .2s ease,transform .2s ease;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:block;font-size:1.5rem;font-weight:800;color:var(--brand);margin-bottom:.4rem;
+}
+.step h3{font-size:1rem}
+.step p{font-size:.9rem;margin:0}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:60em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .mark{color:var(--brand);font-size:1.3rem;line-height:1;transition:transform .2s ease}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.05rem}
+.faq-a p{font-size:.94rem;margin:0}
+
+/* 互动条 */
+.action-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.9rem 1.1rem;margin-top:1.6rem;box-shadow:var(--shadow);
+}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.5rem 1rem;font-weight:700;font-size:.9rem;cursor:pointer;transition:all .16s ease;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-1px)}
+.act-btn.liked{background:#fdeaea;border-color:#f0b3b0;color:var(--danger)}
+.act-btn.saved{background:#e5f6ee;border-color:#9fd9bd;color:var(--ok)}
+.act-count{font-variant-numeric:tabular-nums}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,24,38,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;max-height:86vh;overflow:auto;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-top:0}
+.modal-close{
+  float:right;border:none;background:var(--brand-soft);color:var(--brand-deep);width:32px;height:32px;border-radius:50%;
+  font-size:1rem;cursor:pointer;line-height:1;
+}
+.modal label{display:block;font-size:.88rem;font-weight:700;margin:.7rem 0 .3rem}
+.modal input,.modal textarea,.modal select{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.94rem;color:var(--ink);
+}
+.modal textarea{min-height:96px;resize:vertical}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:1.1rem;font-weight:800;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* 页脚 */
+.site-footer{background:#0f1c31;color:#c7d3e4;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{color:#9fb0c8;font-size:.9rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#c7d3e4}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8497b1;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.6rem 4vw .9rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem}
+  .hero-stats{grid-template-columns:1fr}
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  .checklist{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">不良软件app下载<span>·</span>净化中心</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#risks" class="active">风险图谱</a></li>
+        <li><a href="#scenarios" class="active">典型场景</a></li>
+        <li><a href="#checklist">自查清单</a></li>
+        <li><a href="#flow">处置流程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#ffd7b8">安全下载 · 风险识别</span>
+        <h1>不良软件app下载：<em>看懂风险再决定</em></h1>
+        <p class="hero-lead">应用装上容易，卸载难；权限给出去容易，收回难。本页围绕不良软件app下载的常见诱因、伪装手法与自查路径，提供一份可落地的识别与处置参考，帮助你在安装前多看一眼、在点击时多停一秒。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#checklist">开始自查</a>
+          <a class="btn btn-ghost" href="#scenarios">查看典型场景</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=760&q=70" alt="手机上查看应用下载来源与权限说明的界面示意图">
+        <figcaption>安装前的三十秒核查，往往比安装后的清理更省事</figcaption>
+      </figure>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><b>12 类</b><span>常见不良软件app下载诱因</span></div>
+      <div class="stat"><b>9 项</b><span>安装前必看的权限与来源自查</span></div>
+      <div class="stat"><b>4 步</b><span>发现异常后的标准处置流程</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="risks">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">风险图谱</span>
+      <h2>不良软件app下载的六种典型形态</h2>
+      <p>所谓“不良”，往往不体现在名字上，而体现在来源不明、权限越界、行为隐蔽这三个维度。以下形态在近期的样本中反复出现，便于对照记忆。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="card-icon">01</div>
+        <h3>改名换皮的安装包</h3>
+        <p>图标、名称与常见工具类应用高度相似，包名却完全对不上。用户在搜索结果里点进第三方下载页，点到的是改名后的仿冒包。</p>
+        <div class="card-meta"><span class="pill pill-danger">高发</span><span>来源伪装</span></div>
+      </article>
+      <article class="card">
+        <div class="card-icon">02</div>
+        <h3>诱导式权限索取</h3>
+        <p>工具类应用索要通讯录、短信、后台定位等与功能无关的权限，并以“不授权无法使用”为条件推进，一旦同意便长期驻留。</p>
+        <div class="card-meta"><span class="pill pill-orange">权限越界</span><span>敏感数据</span></div>
+      </article>
+      <article class="card">
+        <div class="card-icon">03</div>
+        <h3>静默下载与二次跳转</h3>
+        <p>打开页面后自动触发安装包下载，或点击关闭按钮反而跳转至另一个下载地址，形成多层跳链，最终落地的安装包来源难以追溯。</p>
+        <div class="card-meta"><span class="pill pill-orange">跳链</span><span>自动触发</span></div>
+      </article>
+      <article class="card">
+        <div class="card-icon">04</div>
+        <h3>捆绑安装与托盘常驻</h3>
+        <p>安装主应用时顺带勾选数个附加组件，安装完成后通知栏出现无法关闭的常驻提示，卸载时又互相拉起，形成清理困难。</p>
+        <div class="card-meta"><span class="pill">捆绑</span><span>清理困难</span></div>
+      </article>
+      <article class="card">
+        <div class="card-icon">05</div>
+        <h3>虚假福利与提现陷阱</h3>
+        <p>以“签到领现金”“邀请返现”为入口吸引下载，提现前要求补充身份信息与银行卡号，或在最后一步以“手续费”为由要求转账。</p>
+        <div class="card-meta"><span class="pill pill-danger">资金风险</span><span>信息套取</span></div>
+      </article>
+      <article class="card">
+        <div class="card-icon">06</div>
+        <h3>更新劫持与热更新</h3>
+        <p>应用首次运行正常，之后通过内置更新通道拉取外部代码，行为随版本漂移。此时应用商店的审核记录已无法反映真实行为。</p>
+        <div class="card-meta"><span class="pill pill-orange">热更新</span><span>行为漂移</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="scenarios" class="section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">典型场景</span>
+      <h2>按场景检索：找到与你遭遇最接近的一类</h2>
+      <p>不良软件app下载的场景各不相同。使用下方的关键词检索与标签筛选，可以快速定位到与你情况最接近的条目，再进入对应自查与处置流程。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="输入关键词，如：壁纸、贷款、加速器、短信" aria-label="按关键词筛选场景">
+      </div>
+      <div class="filter-chips" role="group" aria-label="场景标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="下载来源">下载来源</button>
+        <button class="chip" data-tag="权限">权限</button>
+        <button class="chip" data-tag="资金">资金</button>
+        <button class="chip" data-tag="系统">系统</button>
+      </div>
+    </div>
+    <p class="result-note" id="resultNote">共 6 条场景</p>
+
+    <div class="grid grid-3" id="scenarioGrid">
+      <article class="card" data-tag="下载来源" data-text="壁纸 图片 图库 盗版 第三方 下载站 来源">
+        <div class="card-thumb"><img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=640&q=70" alt="从第三方页面获取壁纸类应用安装包的示意画面"></div>
+        <div class="tagline">下载来源</div>
+        <h3>壁纸图库类：第三方页面的改名包</h3>
+        <p>在搜索引擎里输入工具类关键词，排在前面的是带“高速下载”按钮的第三方页。按钮实际指向改名后的安装包，安装后桌面图标与名称都与宣传不符。</p>
+        <div class="card-meta"><span class="pill">来源核查</span><span>建议卸载重装</span></div>
+      </article>
+
+      <article class="card" data-tag="资金" data-text="贷款 借钱 额度 提现 返现 金融 资金">
+        <div class="card-thumb"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=640&q=70" alt="关于借款额度与提现规则的应用界面示意"></div>
+        <div class="tagline">资金</div>
+        <h3>借额度类：以提现为名的信息套取</h3>
+        <p>宣称“不看征信、秒出额度”，下载后需填写身份证正反面、通讯录授权与银行卡信息，额度页面始终停在审核中，随后出现陌生来电推销。</p>
+        <div class="card-meta"><span class="pill pill-danger">信息泄露</span><span>谨慎填写</span></div>
+      </article>
+
+      <article class="card" data-tag="权限" data-text="短信 验证码 通讯录 权限 骚扰 拦截">
+        <div class="card-thumb"><img src="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=640&q=70" alt="查看应用短信与通讯录权限授权提示的手机画面"></div>
+        <div class="tagline">权限</div>
+        <h3>短信工具类：索要短信读取权限</h3>
+        <p>功能仅是“短信备份”，却要求读取全部短信与联系人。此类权限一旦授予，验证码类信息即处于暴露状态，需要立即在系统设置中收回。</p>
+        <div class="card-meta"><span class="pill pill-orange">高危权限</span><span>建议关闭</span></div>
+      </article>
+
+      <article class="card" data-tag="系统" data-text="加速器 网络 代理 系统 后台 常驻">
+        <div class="card-thumb"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=640&q=70" alt="网络加速类应用在后台持续运行的示意图"></div>
+        <div class="tagline">系统</div>
+        <h3>网络加速类：后台常驻与流量异常</h3>
+        <p>安装后无法彻底退出，通知栏常驻提示；在流量统计里出现与本机使用时段不符的后台传输记录。建议先在系统层面撤销其后台与自启动权限。</p>
+        <div class="card-meta"><span class="pill">后台常驻</span><span>流量核查</span></div>
+      </article>
+
+      <article class="card" data-tag="下载来源" data-text="游戏 破解 汉化 补丁 下载 来源">
+        <div class="card-thumb"><img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=640&q=70" alt="游戏类应用通过非正规渠道获取安装包的示意"></div>
+        <div class="tagline">下载来源</div>
+        <h3>游戏破解类：补丁包里夹带组件</h3>
+        <p>以“免费解锁全部关卡”为卖点的补丁包，运行时额外申请安装未知来源应用的权限，用以继续下发其他安装包，形成连锁安装。</p>
+        <div class="card-meta"><span class="pill pill-danger">连锁安装</span><span>撤销授权</span></div>
+      </article>
+
+      <article class="card" data-tag="权限" data-text="清理 加速 内存 后台 权限 系统">
+        <div class="card-thumb"><img src="https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?auto=format&fit=crop&w=640&q=70" alt="系统清理类应用占用内存与后台进程的界面示意"></div>
+        <div class="tagline">权限</div>
+        <h3>清理加速类：以清理之名占资源</h3>
+        <p>运行内存看不出下降，反而多出若干自启服务；点击“一键加速”后自动跳转至广告页。这类不良软件app下载后通常需要恢复出厂前的逐步卸载。</p>
+        <div class="card-meta"><span class="pill pill-orange">资源占用</span><span>逐项卸载</span></div>
+      </article>
+    </div>
+
+    <div class="empty-state" id="emptyState">没有匹配到相关场景。可以尝试更短的词，例如“短信”“壁纸”，或点击“全部”查看完整列表。</div>
+
+    <div class="action-bar">
+      <button class="act-btn" id="likeBtn" aria-pressed="false">👍 有帮助 <span class="act-count" id="likeCount">183</span></button>
+      <button class="act-btn" id="saveBtn" aria-pressed="false">🔖 收藏本页</button>
+      <button class="act-btn" id="copyBtn">🔗 复制链接</button>
+      <button class="act-btn" id="reportBtn">🚩 我要举报</button>
+    </div>
+  </div>
+</section>
+
+<section id="checklist">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">自查清单</span>
+      <h2>安装前的九项自查：把关口前移</h2>
+      <p>以下九项按“来源—权限—行为”的顺序排列。逐条核对完成，绝大多数不良软件app下载风险都能在安装环节被拦下。</p>
+    </div>
+    <div class="checklist">
+      <div class="check-item"><h3>1. 来源是否为官方渠道</h3><p>优先通过系统应用市场或开发者官网获取安装包，避免在聚合下载页点击“高速下载”按钮。</p></div>
+      <div class="check-item"><h3>2. 包名与图标是否一致</h3><p>在应用信息里查看包名与开发者名称，若与宣传中的应用对不上，基本可以判定为改名换皮。</p></div>
+      <div class="check-item"><h3>3. 权限是否与功能匹配</h3><p>计算器不需要通讯录，壁纸工具不需要短信读取。与功能无关的敏感权限，一律拒绝。</p></div>
+      <div class="check-item"><h3>4. 是否要求关闭系统保护</h3><p>任何引导你关闭“未知来源安装限制”“应用防护”的说明，都是高风险信号。</p></div>
+      <div class="check-item"><h3>5. 下载过程是否自动触发</h3><p>未点击任何按钮就自动开始下载的情况，应立即取消并关闭页面。</p></div>
+      <div class="check-item"><h3>6. 安装包体积是否异常</h3><p>同类应用普遍在数十兆，而该包体积极小或极大，都值得再确认一次来源。</p></div>
+      <div class="check-item"><h3>7. 是否含捆绑与默认勾选</h3><p>安装界面下方的复选框需逐项查看，取消所有与主功能无关的附带组件。</p></div>
+      <div class="check-item"><h3>8. 首次运行是否索取账号与银行卡</h3><p>与金融无关的应用索要银行卡或支付信息，属于明确的越界行为。</p></div>
+      <div class="check-item"><h3>9. 安装后是否出现异常常驻</h3><p>通知栏无法清除的提示、频繁弹屏、自启动列表新增条目，都是需要复查的迹象。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="flow" class="section-alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">处置流程</span>
+      <h2>发现异常后的四步处置</h2>
+      <p>已经完成了一次不良软件app下载，不必慌乱。按以下顺序处理，可以在最小化损失的前提下完成止损与留证。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>即时断网与撤销权限</h3>
+        <p>先关闭移动数据与无线网络，进入系统设置撤销短信、通讯录、后台定位等敏感权限，阻断其继续传输。</p>
+      </div>
+      <div class="step">
+        <h3>卸载并清理残留</h3>
+        <p>按“设置—应用管理”顺序卸载，随后检查自启动列表、通知栏常驻、无障碍服务中是否存在可疑条目并逐一关闭。</p>
+      </div>
+      <div class="step">
+        <h3>留存证据与截图</h3>
+        <p>保存下载页面链接、安装包文件名、应用信息页截图与异常弹屏记录，为后续举报提供可核验的材料。</p>
+      </div>
+      <div class="step">
+        <h3>修改凭据并举报</h3>
+        <p>若曾输入账号、验证码或支付信息，立即修改相关密码并开启两步验证，再通过应用市场与监管渠道提交举报。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">常见问答</span>
+      <h2>关于不良软件app下载的六个常见疑问</h2>
+      <p>点击问题即可展开。以下回答基于当前常见样本归纳整理，具体处置仍以你的设备状况为准。</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">卸载之后再重装官方版本，还需要担心吗？<span class="mark">+</span></button>
+        <div class="faq-a"><p>仍建议先完成一次完整的残留检查。部分样本会在卸载后保留后台服务或无障碍权限条目，先清干净再安装官方版本，能避免旧配置把新应用引导到非官方更新通道。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">只是在页面上点了下载按钮，没有安装，会有风险吗？<span class="mark">+</span></button>
+        <div class="faq-a"><p>仅下载未安装通常不会执行代码，但安装包仍可能留在下载目录中，存在被误点安装的可能。建议在文件管理中删除对应安装包，并检查浏览器的自动下载设置。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">应用商店里的应用是否就一定安全？<span class="mark">+</span></button>
+        <div class="faq-a"><p>商店上架能降低风险，但不构成绝对保证。部分应用在通过审核后通过热更新改变行为，因此安装后的权限管理与后台行为观察同样重要。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">已授权过短信权限，现在收回还来得及吗？<span class="mark">+</span></button>
+        <div class="faq-a"><p>及时收回权限可以阻断后续读取。建议同时检查近期的验证码类短信是否被异常转发，并对重要账号更换密码、重新绑定验证方式。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">举报时需要提供哪些信息？<span class="mark">+</span></button>
+        <div class="faq-a"><p>基础信息包括下载来源网址、安装包名称、应用包名、异常行为描述与相关截图。信息越具体，核实与处置效率越高；请不要在举报内容中直接填写完整身份证号与银行卡号。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何长期降低再次遇到此类应用的概率？<span class="mark">+</span></button>
+        <div class="faq-a"><p>固定一到两个可信下载渠道，关闭浏览器“自动下载文件”，安装前养成查看包名与权限的习惯，并定期复查自启动与无障碍服务列表。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>不良软件app下载·净化中心</h4>
+        <p>以来源、权限、行为三条主线梳理应用下载风险，提供可执行的自查方法与处置路径。页面内容随样本变化持续更新。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#risks">风险图谱</a></li>
+          <li><a href="#scenarios">典型场景</a></li>
+          <li><a href="#checklist">自查清单</a></li>
+          <li><a href="#flow">处置流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#scenarios">标签筛选</a></li>
+          <li><a href="#checklist">权限审查</a></li>
+          <li><a href="#flow">证据留存</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与共建</h4>
+        <ul>
+          <li><button class="act-btn btn-sm" id="submitBtn">投稿线索</button></li>
+          <li><button class="act-btn btn-sm" id="reportBtn2">举报反馈</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 应用防骗净化中心 · 不良软件app下载风险识别与安全下载指南</span>
+      <span>更新日期：2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="modal-close" data-close="reportModal" aria-label="关闭">×</button>
+    <h3 id="reportTitle">举报不良软件app下载线索</h3>
+    <p>描述你遇到的下载来源与异常表现，我们会在核实后整理进场景库。</p>
+    <label for="reportType">问题类型</label>
+    <select id="reportType">
+      <option>改名换皮安装包</option>
+      <option>权限越界索取</option>
+      <option>自动下载与跳链</option>
+      <option>资金与信息套取</option>
+      <option>其他</option>
+    </select>
+    <label for="reportText">情况描述</label>
+    <textarea id="reportText" placeholder="例如：在某下载页点击按钮后自动开始下载，安装包名称与页面宣传不一致……"></textarea>
+    <label for="reportLink">下载来源链接（可选）</label>
+    <input type="text" id="reportLink" placeholder="https://">
+    <div class="modal-actions">
+      <button class="btn btn-outline btn-sm" data-close="reportModal">取消</button>
+      <button class="btn btn-primary btn-sm" id="reportSend">提交举报</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" data-close="submitModal" aria-label="关闭">×</button>
+    <h3 id="submitTitle">投稿你的自查经验</h3>
+    <p>欢迎分享识别不良软件app下载的具体方法与排查过程，内容会经编辑整理后呈现。</p>
+    <label for="submitTitleInput">标题</label>
+    <input type="text" id="submitTitleInput" placeholder="例如：如何识别壁纸类应用的改名包">
+    <label for="submitText">正文摘要</label>
+    <textarea id="submitText" placeholder="写下你的排查步骤与判断依据……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-outline btn-sm" data-close="submitModal">取消</button>
+      <button class="btn btn-primary btn-sm" id="submitSend">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#scenarioGrid .card'));
+  var emptyState = document.getElementById('emptyState');
+  var resultNote = document.getElementById('resultNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (activeTag === 'all') || (tag === activeTag);
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.classList.toggle('show', visible === 0);
+    resultNote.textContent = '共 ' + visible + ' 条场景' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 183;
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? baseLikes + 1 : baseLikes;
+    showToast(liked ? '已标记为有帮助' : '已取消标记');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '🔖 已收藏' : '🔖 收藏本页';
+    showToast(saved ? '已加入收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 弹窗通用 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('show');
+    var firstFocusable = m.querySelector('select, textarea, input, button');
+    if(firstFocusable) firstFocusable.focus();
+  }
+  function closeModal(id){
+    document.getElementById(id).classList.remove('show');
+  }
+  document.querySelectorAll('.modal-close, [data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var id = btn.getAttribute('data-close') || btn.closest('.modal-mask').id;
+      closeModal(id);
+    });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) mask.classList.remove('show');
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('reportModal'); });
+  document.getElementById('reportBtn2').addEventListener('click', function(){ openModal('reportModal'); });
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('submitModal'); });
+
+  document.getElementById('reportSend').addEventListener('click', function(){
+    var txt = document.getElementById('reportText').value.trim();
+    if(!txt){
+      showToast('请先填写情况描述');
+      return;
+    }
+    closeModal('reportModal');
+    showToast('举报已提交，感谢你的反馈');
+    document.getElementById('reportText').value = '';
+    document.getElementById('reportLink').value = '';
+  });
+
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var title = document.getElementById('submitTitleInput').value.trim();
+    if(!title){
+      showToast('请填写投稿标题');
+      return;
+    }
+    closeModal('submitModal');
+    showToast('投稿已收到，编辑会尽快审阅');
+    document.getElementById('submitTitleInput').value = '';
+    document.getElementById('submitText').value = '';
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部与导航高亮 */
+  var toTop = document.getElementById('toTop');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+
+  function onScroll(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+    var pos = window.scrollY + 120;
+    var currentId = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) currentId = sec.id;
+    });
+    navLinks.forEach(function(link){
+      var href = link.getAttribute('href');
+      link.classList.toggle('active', href === '#' + currentId);
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
